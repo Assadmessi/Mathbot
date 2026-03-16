@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mathbot",
+  "main": "worker.js",
+  "compatibility_date": "2026-03-16",
+  "ai": {
+    "binding": "AI"
+  }
+}

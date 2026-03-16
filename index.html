@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MathBot AI Teacher</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <div>
+        <h1>MathBot AI Teacher</h1>
+        <p class="subtitle">Ask real math questions and get step-by-step teaching from AI.</p>
+      </div>
+      <div class="badge" id="statusBadge">Backend not connected</div>
+    </div>
+
+    <div class="teacher-panel">
+      <div class="field-group">
+        <label for="studentLevel">Student Level</label>
+        <select id="studentLevel">
+          <option value="beginner">Beginner</option>
+          <option value="intermediate">Intermediate</option>
+          <option value="advanced">Advanced</option>
+        </select>
+      </div>
+
+      <div class="field-group grow">
+        <label for="topicInput">Topic or Question</label>
+        <input
+          id="topicInput"
+          type="text"
+          placeholder="Example: Teach me Math.random() with easy examples"
+        />
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="runBtn">Ask MathBot</button>
+      <button id="exampleBtn" type="button">Try Example</button>
+      <button id="clearBtn">Clear Chat</button>
+    </div>
+
+    <div id="output" class="output" aria-live="polite"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
