@@ -6,7 +6,7 @@ const topicInput = document.getElementById("topicInput");
 const studentLevel = document.getElementById("studentLevel");
 const statusBadge = document.getElementById("statusBadge");
 
-const API_URL = "https://YOUR-CLOUDFLARE-WORKER-URL.workers.dev/api/chat";
+const API_URL = "https://mathbot.ayehtetheinmessi.workers.dev/api/chat";
 
 const conversation = [
   {
